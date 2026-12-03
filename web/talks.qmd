@@ -126,7 +126,7 @@ More info about the Special Session  [here](https://www.linkedin.com/posts/milad
 ## London Data Week
 
 During the 2024 London Data Week we organised a public event about 
-[Web Archives: An Untapped Source Of Smart Data](https://londondataweek.org/events/#web-archives-an-untapped-source-of-smart-data){target="_blank"}.
+[Web Archives: An Untapped Source Of Smart Data](https://londondataweek.org/ldw24-events/#web-archives-an-untapped-source-of-smart-data){target="_blank"}.
 
 Despite their existence since the early days of the internet, web archives remain 
 an underutilised resource with immense potential. The session raised awareness 

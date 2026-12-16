@@ -12,7 +12,7 @@
 window.ATLAS_ANNOTATION_CONFIG = Object.freeze({
   supabaseUrl: "https://cjnwcjbugsjolcwaleqj.supabase.co",
   supabasePublishableKey: "sb_publishable_YJNx3sSRiv2dnmqF5MfI4Q_25f60gm5",
-  studyId: "",
+  studyId: "atlas-pilot-1",
   environment: "production",
   contactEmail: "leonardo.castrogonzalez@bristol.ac.uk or e.tranos@bristol.ac.uk",
   redirectUrl: "https://www.urbaneconomies.co.uk/annotation.html"
